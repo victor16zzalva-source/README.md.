@@ -11,4 +11,3 @@ Este proyecto demuestra cómo colaborar usando Pull Requests en GitHub.
 4. Commit de cambios
 5. Pull Request
 
-6. README.md
